@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مريم | خريجة إدارة الأعمال</title>
+<meta name="claude:search" content="موقع تهنئة بالتخرج لمريم، خريجة قسم إدارة الأعمال. عدة صفحات: رئيسية، اختبار أسئلة إدارة أعمال، لعبة أرباح مشروع، لعبة مطابقة مصطلحات، ورسالة تهنئة. حركات كثيرة وألوان عنابي وتركوازي على خلفية فاتحة.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#F3F0FF;--ink:#1E1B4B;--soft:#5b5880;--pink:#D6336C;--mint:#0E9F8E;--gold:#F5B301;--card:#fff;--line:#ddd8f5;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14122e;--ink:#F3F0FF;--soft:#b7b3dc;--pink:#F06595;--mint:#2DD4BF;--card:#201d45;--line:#363266}}
+:root[data-theme="dark"]{--bg:#14122e;--ink:#F3F0FF;--soft:#b7b3dc;--pink:#F06595;--mint:#2DD4BF;--card:#201d45;--line:#363266}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Tajawal',Tahoma,sans-serif;line-height:1.8;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:6px;overflow-x:auto;padding:10px 14px;background:var(--bg);border-bottom:1px solid var(--line)}
+nav a{flex:none;padding:7px 16px;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:500;transition:background .25s,color .25s}
+nav a.on{background:var(--ink);color:var(--bg)}
+main{max-width:640px;margin:0 auto;padding:26px 18px 70px}
+.pg{display:none}.pg.show{display:block}
+.pg.show>*{animation:in .65s cubic-bezier(.2,.8,.2,1) both}
+.pg.show>*:nth-child(2){animation-delay:.09s}.pg.show>*:nth-child(3){animation-delay:.18s}.pg.show>*:nth-child(4){animation-delay:.27s}
+@keyframes in{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+h1,h2{font-family:'Lalezar',Tahoma,sans-serif;font-weight:400;margin:0}
+h2{font-size:34px;color:var(--pink);margin-bottom:4px}
+.hero{text-align:center;padding:14px 0 10px;position:relative}
+.name{display:flex;justify-content:center;direction:rtl;font-family:'Lalezar',Tahoma,sans-serif;font-size:clamp(90px,30vw,150px);line-height:1.05;color:var(--ink)}
+.name span{display:inline-block;opacity:0;transform:translateY(60px) rotate(8deg);animation:pop .7s cubic-bezier(.3,1.5,.5,1) forwards}
+.name span:nth-child(2){animation-delay:.12s;color:var(--pink)}.name span:nth-child(3){animation-delay:.24s}.name span:nth-child(4){animation-delay:.36s;color:var(--mint)}
+@keyframes pop{to{opacity:1;transform:none}}
+.cap{font-size:58px;display:block;animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px) rotate(-6deg)}}
+.tag{display:inline-block;margin-top:6px;padding:5px 18px;border-radius:8px;background:var(--ink);color:var(--bg);font-weight:700}
+.lead{color:var(--soft);margin:14px auto 0;max-width:30em}
+.grid{display:grid;gap:12px;margin-top:26px}
+.tile{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:16px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;transition:transform .25s,border-color .25s}
+.tile:hover,.tile:active{transform:translateX(-6px);border-color:var(--pink)}
+.tile b{display:block;font-size:18px}.tile small{color:var(--soft)}
+.ico{font-size:30px;width:52px;height:52px;display:grid;place-items:center;border-radius:14px;background:var(--bg);flex:none}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;margin-bottom:14px}
+.bar i{display:block;height:100%;width:0;background:var(--pink);transition:width .5s}
+.opt{display:block;width:100%;text-align:right;font:inherit;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:11px 14px;margin-top:9px;cursor:pointer;transition:transform .2s,border-color .2s,background .2s}
+.opt:hover{border-color:var(--pink)}
+.opt.ok{background:var(--mint);border-color:var(--mint);color:#06201c;animation:ok .4s}
+.opt.no{border-color:var(--pink);animation:shake .4s}
+@keyframes ok{50%{transform:scale(1.04)}}
+@keyframes shake{25%{transform:translateX(8px)}75%{transform:translateX(-8px)}}
+.btn{font:inherit;font-weight:700;cursor:pointer;border:0;border-radius:12px;padding:11px 24px;background:var(--pink);color:#fff;margin-top:14px;transition:transform .2s}
+.btn:active{transform:scale(.95)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+input[type=range]{width:100%;accent-color:var(--pink)}
+.row{display:flex;justify-content:space-between;gap:8px;font-weight:500}
+.big{font-family:'Lalezar',Tahoma,sans-serif;font-size:42px;color:var(--mint)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:14px}
+.mc{aspect-ratio:1;perspective:600px;border:0;background:none;padding:0;font:inherit;cursor:pointer}
+.mc div{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.mc.f div,.mc.d div{transform:rotateY(180deg)}
+.mc span{position:absolute;inset:0;display:grid;place-items:center;text-align:center;border-radius:14px;backface-visibility:hidden;padding:6px;font-size:13px;line-height:1.4}
+.mc .a{background:var(--ink);color:var(--bg);font-size:28px}
+.mc .b{background:var(--card);border:2px solid var(--line);color:var(--ink);transform:rotateY(180deg)}
+.mc.d .b{border-color:var(--mint);background:var(--mint);color:#06201c;font-weight:700}
+.letter p{margin:0 0 12px}
+.cf{position:fixed;top:-20px;width:10px;height:16px;z-index:20;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+.hero{isolation:isolate}
+.hero::before{content:"";position:absolute;inset:-10px -10px auto;height:300px;background:radial-gradient(closest-side,rgba(214,51,108,.25),transparent);z-index:-1;animation:glow 4s ease-in-out infinite}
+@keyframes glow{50%{transform:scale(1.15);opacity:.7}}
+.tag{background:linear-gradient(90deg,var(--pink),#7c3aed);color:#fff}
+.hh{position:fixed;bottom:-40px;z-index:0;pointer-events:none;color:var(--pink);animation:rise linear forwards}
+@keyframes rise{to{transform:translateY(-115vh) translateX(var(--dx,20px)) rotate(25deg);opacity:0}}
+#curtain{position:fixed;inset:0;z-index:30;background:linear-gradient(135deg,var(--pink),#7c3aed);display:grid;place-items:center;transform:translateX(100%);pointer-events:none;color:#fff;font-size:90px}
+#curtain span{animation:beat .7s ease-in-out infinite}
+@keyframes beat{30%{transform:scale(1.3)}60%{transform:scale(.95)}}
+#curtain.in{transform:none;transition:transform .48s cubic-bezier(.7,0,.3,1)}
+#curtain.out{transform:translateX(-100%);transition:transform .5s cubic-bezier(.7,0,.3,1)}
+main,nav{position:relative;z-index:1}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="curtain" aria-hidden="true"><span>♥</span></div>
+<nav id="nav">
+<a href="#home">الرئيسية</a><a href="#quiz">اختبار</a><a href="#profit">مشروعي</a><a href="#match">مطابقة</a><a href="#wish">رسالة</a>
+</nav>
+<main>
+
+<section class="pg" id="home">
+<div class="hero">
+<span class="cap" aria-hidden="true">🎓</span>
+<div class="name" aria-label="مريم"><span>م</span><span>ر</span><span>ي</span><span>م</span></div>
+<span class="tag">♥ خريجة قسم إدارة الأعمال ♥</span>
+<p class="lead">كل سهرة وكل امتحان وكل دمعة وضحكة، صارت اليوم شهادة. هذا الموقع هدية صغيرة من القلب، وفيه ألعاب من صميم دراستج.</p>
+</div>
+<div class="grid">
+<a class="tile" href="#quiz"><span class="ico">📝</span><span><b>اختبار الخريجة</b><small>ست أسئلة من مواد القسم</small></span></a>
+<a class="tile" href="#profit"><span class="ico">📈</span><span><b>مشروعي</b><small>سعّري منتجج وحققي أعلى ربح</small></span></a>
+<a class="tile" href="#match"><span class="ico">🧩</span><span><b>مطابقة المصطلحات</b><small>اربطي كل مصطلح بمعناه</small></span></a>
+<a class="tile" href="#wish"><span class="ico">💌</span><span><b>رسالة التهنئة</b><small>فيها مفاجأة</small></span></a>
+</div>
+</section>
+
+<section class="pg" id="quiz">
+<h2>اختبار الخريجة</h2>
+<div class="box" id="qbox"></div>
+</section>
+
+<section class="pg" id="profit">
+<h2>مشروعي</h2>
+<p style="color:var(--soft);margin:0">أنتِ صاحبة محل. كل جولة تحدد السعر، والزبائن يقلّون كلما غليتي. تكلفة القطعة وطلب السوق يتغيران كل جولة.</p>
+<div class="box" id="pbox"></div>
+</section>
+
+<section class="pg" id="match">
+<h2>مطابقة المصطلحات</h2>
+<p style="color:var(--soft);margin:0">اقلبي بطاقتين. إذا المصطلح ومعناه تطابقوا يثبتون. <b id="mv">0</b> حركة.</p>
+<div class="cards" id="mgrid"></div>
+<button class="btn" id="mre">إعادة اللعب</button>
+</section>
+
+<section class="pg" id="wish">
+<h2>إلج يا مريم ♥</h2>
+<div class="box letter">
+<p>يا مريم، تعبتي وسهرتي وصبرتي، واليوم تقطفين ثمرة كل هالسنين.</p>
+<p>من أول محاضرة إلى آخر امتحان أثبتي إنج قدها. وكل مرة تعبتي بيها، كان كل اللي حواليج يشوفون إصرارج ويفتخرون.</p>
+<p>الله يوفقج بكل خطوة جاية، وتصيرين اسم كبير بعالم الأعمال، وتبقين دايماً بقلوبنا.</p>
+<p style="color:var(--pink);font-weight:700">ألف مبروك يا غالية ♥ بكل حب.</p>
+</div>
+<button class="btn" id="boom">اضغطي هنا 🎉</button>
+</section>
+
+</main>
+<script>
+var $=function(i){return document.getElementById(i)};
+function confetti(n){var c=['#D6336C','#0E9F8E','#F5B301','#7c6cf0'];for(var i=0;i<(n||60);i++){var e=document.createElement('i');e.className='cf';e.style.left=Math.random()*100+'vw';e.style.background=c[i%4];e.style.animationDuration=(2+Math.random()*2)+'s';e.style.animationDelay=Math.random()*.5+'s';e.style.borderRadius=i%3?'2px':'50%';document.body.appendChild(e);setTimeout(function(x){x.remove()},4800,e)}}
+
+/* router */
+var ids=['home','quiz','profit','match','wish'];
+function route(){var h=location.hash.slice(1);if(ids.indexOf(h)<0)h='home';
+ids.forEach(function(i){$(i).classList.toggle('show',i===h)});
+document.querySelectorAll('#nav a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+h)});
+window.scrollTo(0,0)}
+function go(){var c=$('curtain');c.className='in';setTimeout(function(){route();c.className='out';setTimeout(function(){c.className=''},540)},500)}
+window.addEventListener('hashchange',go);route();
+function heart(){var h=document.createElement('span');h.className='hh';h.textContent='♥';h.style.left=Math.random()*100+'vw';h.style.fontSize=(12+Math.random()*22)+'px';h.style.opacity=.25+Math.random()*.4;h.style.setProperty('--dx',(Math.random()*80-40)+'px');h.style.animationDuration=(7+Math.random()*6)+'s';document.body.appendChild(h);setTimeout(function(){h.remove()},13500)}
+function heartBurst(n){for(var i=0;i<n;i++)setTimeout(heart,i*40)}
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(heart,1100);
+setTimeout(function(){if((location.hash||'#home')==='#home')confetti(40)},900);
+
+/* quiz */
+var Q=[
+['تحليل SWOT يقيس ماذا؟',['القوة والضعف والفرص والتهديدات','الأرباح والخسائر فقط','رواتب الموظفين','حجم المبيعات الشهري'],0],
+['المعادلة المحاسبية الأساسية هي:',['الأصول = الإيرادات − المصروفات','الأصول = الخصوم + حقوق الملكية','الخصوم = الأصول + الأرباح','الأرباح = الأصول × الخصوم'],1],
+['ماذا يعني ROI؟',['معدل دوران الموظفين','العائد على الاستثمار','قيمة المخزون','نسبة الضريبة'],1],
+['الوظيفة الإدارية التي تقارن الأداء الفعلي بالمخطط هي:',['التخطيط','التنظيم','التوجيه','الرقابة'],3],
+['أي عنصر من عناصر المزيج التسويقي 4Ps؟',['الترويج','الإهلاك','الميزانية','التوظيف'],0],
+['نقطة التعادل تكون عندما:',['الأرباح أعلى ما يمكن','الإيرادات تساوي التكاليف','المخزون يصفّر','الأسعار تنخفض'],1]];
+var qi=0,qs=0;
+function qShow(){var b=$('qbox');
+if(qi>=Q.length){var g=qs>=5?'مديرة بالفطرة 👑':qs>=3?'شغل حلو، كمّلي':'راجعي المحاضرات 😄';b.innerHTML='<div class="big">'+qs+' / '+Q.length+'</div><p>'+g+'</p><button class="btn" id="qr">عيدي الاختبار</button>';if(qs>=5)confetti(80);$('qr').onclick=function(){qi=0;qs=0;qShow()};return}
+var q=Q[qi];b.innerHTML='<div class="bar"><i style="width:'+(qi/Q.length*100)+'%"></i></div><b>'+q[0]+'</b>';
+q[1].forEach(function(t,k){var o=document.createElement('button');o.className='opt';o.textContent=t;o.onclick=function(){
+var all=b.querySelectorAll('.opt');all.forEach(function(x){x.onclick=null});
+if(k===q[2]){o.classList.add('ok');qs++}else{o.classList.add('no');all[q[2]].classList.add('ok')}
+setTimeout(function(){qi++;qShow()},950)};b.appendChild(o)})}
+qShow();
+
+/* profit sim */
+var ev=[['موسم عيد: الطلب عالي',0,1.5],['ارتفع سعر المورّد',3,1],['حملة إعلانية ناجحة',0,1.3],['منافس فتح جنبج',0,.7],['الوضع عادي',0,1]];
+var pr=0,tot=0,best=0,cost=4,dm=1,price=8;
+function pNew(){pr=0;tot=0;best=0;pRound()}
+function pRound(){var b=$('pbox');
+if(pr>=5){var pct=Math.round(tot/best*100);b.innerHTML='<div class="big">'+Math.round(tot)+' دينار</div><p>وصلتي إلى '+pct+'% من أفضل ربح ممكن. '+(pct>=90?'تسعيرج احترافي 👏':'جربي مرة ثانية وراقبي التكلفة.')+'</p><button class="btn" id="pr">لعبة جديدة</button>';if(pct>=90)confetti(70);$('pr').onclick=pNew;return}
+var e=ev[Math.floor(Math.random()*ev.length)];cost=4+e[1];dm=e[2];
+b.innerHTML='<div class="bar"><i style="width:'+(pr/5*100)+'%"></i></div><b>الجولة '+(pr+1)+' من 5</b><p style="margin:2px 0 10px;color:var(--soft)">'+e[0]+'. التكلفة: '+cost+' دنانير للقطعة.</p><div class="row"><span>السعر: <b id="pv">'+price+'</b> دينار</span><span>الزبائن: <b id="dv"></b></span></div><input type="range" min="4" max="20" value="'+price+'" id="ps" aria-label="السعر"><div class="row"><span>الربح المتوقع</span><span class="big" id="pf" style="font-size:30px"></span></div><button class="btn" id="pgo">ثبّتي السعر</button>';
+function calc(p){var d=Math.max(0,Math.round((100-6*p)*dm));return[d,(p-cost)*d]}
+function up(){price=+$('ps').value;var c=calc(price);$('pv').textContent=price;$('dv').textContent=c[0];$('pf').textContent=Math.round(c[1])}
+$('ps').oninput=up;up();
+$('pgo').onclick=function(){var c=calc(price),m=-1e9;for(var p=4;p<=20;p++)m=Math.max(m,calc(p)[1]);tot+=Math.max(0,c[1]);best+=m;pr++;pRound()}}
+pNew();
+
+/* match */
+var T=[['SWOT','تحليل نقاط القوة والضعف والفرص والتهديدات'],['ROI','العائد على الاستثمار'],['الميزانية','خطة مالية للإيرادات والمصروفات'],['سلسلة التوريد','انتقال المنتج من المورّد إلى الزبون'],['الحصة السوقية','نسبة مبيعات الشركة من السوق'],['رأس المال','الأموال المستثمرة لبدء المشروع']];
+var first=null,lock=false,mv=0,done=0;
+function mNew(){mv=0;done=0;first=null;$('mv').textContent=0;var g=$('mgrid');g.innerHTML='';
+var cs=[];T.forEach(function(t,i){cs.push([i,t[0]]);cs.push([i,t[1]])});
+cs.sort(function(){return Math.random()-.5});
+cs.forEach(function(c){var b=document.createElement('button');b.className='mc';b.setAttribute('aria-label','بطاقة');b.innerHTML='<div><span class="a">?</span><span class="b">'+c[1]+'</span></div>';b.dataset.k=c[0];
+b.onclick=function(){if(lock||b.classList.contains('f')||b.classList.contains('d'))return;b.classList.add('f');
+if(!first){first=b;return}
+mv++;$('mv').textContent=mv;var a=first;first=null;
+if(a.dataset.k===b.dataset.k){a.classList.replace('f','d');b.classList.replace('f','d');done++;if(done===T.length){confetti(90)}}
+else{lock=true;setTimeout(function(){a.classList.remove('f');b.classList.remove('f');lock=false},900)}};
+g.appendChild(b)})}
+$('mre').onclick=mNew;mNew();
+
+$('boom').onclick=function(){confetti(120);heartBurst(40)};
+</script>
+</body>
+</html>
